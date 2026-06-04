@@ -1,5 +1,5 @@
 name: "PWM cooling Control"
-version: "1.0.2"
+version: "1.0.3"
 slug: "pwm_cool"
 description: "Управление многоканальным ШИМ через GPIO на Waveshare шилде"
 arch:
